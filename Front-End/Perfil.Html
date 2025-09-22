@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - Mecânica</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="perfil-container">
+    <h1>👤 Perfil do Usuário</h1>
+
+    <!-- Dados pessoais -->
+    <section class="perfil-info">
+      <h2>Informações Pessoais</h2>
+      <p><strong>Nome:</strong> João Mecânico</p>
+      <p><strong>Email:</strong> joao@mecanica.com</p>
+      <p><strong>Função:</strong> Mecânico</p>
+    </section>
+
+    <!-- Banco de horas -->
+    <section class="perfil-horas">
+      <h2>Banco de Horas</h2>
+      <form id="horasForm">
+        <label for="entrada">Entrada:</label>
+        <input type="time" id="entrada" required>
+
+        <label for="saida">Saída:</label>
+        <input type="time" id="saida" required>
+
+        <button type="submit">Registrar Horas</button>
+      </form>
+
+      <h3>Histórico de Registros</h3>
+      <ul id="listaHoras"></ul>
+    </section>
+
+    <button onclick="location.href='dashboard.html'" class="btn-voltar">⬅️ Voltar</button>
+  </div>
+
+  <script src="js/perfil.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mural de Carros</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="mural-container">
+    <h1>🚗 Mural de Carros</h1>
+
+    <!-- Formulário para adicionar carro -->
+    <form id="formCarro">
+      <input type="text" id="placa" placeholder="Placa do carro" required>
+      <input type="text" id="modelo" placeholder="Modelo do carro" required>
+      <input type="text" id="dono" placeholder="Nome do dono" required>
+      <input type="text" id="servico" placeholder="Serviço a realizar" required>
+      <button type="submit">Adicionar Carro</button>
+    </form>
+
+    <!-- Lista de carros em serviço -->
+    <h2>Carros em Serviço</h2>
+    <ul id="listaCarros"></ul>
+
+    <button onclick="location.href='dashboard.html'" class="btn-voltar">⬅️ Voltar</button>
+  </div>
+
+  <script src="js/mural.js"></script>
+</body>
+</html>

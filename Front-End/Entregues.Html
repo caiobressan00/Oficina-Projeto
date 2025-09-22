@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carros Entregues</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="entregues-container">
+    <h1>🚘 Carros Entregues</h1>
+    <p>Total de entregues no mês: <span id="totalMes">0</span></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Cliente</th>
+          <th>Carro</th>
+          <th>Data Entrega</th>
+        </tr>
+      </thead>
+      <tbody id="listaEntregues">
+        <!-- Dados entram aqui -->
+      </tbody>
+    </table>
+
+    <form id="formEntregue">
+      <input type="text" id="cliente" placeholder="Nome do Cliente" required>
+      <input type="text" id="carro" placeholder="Carro/Modelo" required>
+      <button type="submit">Registrar Entrega</button>
+    </form>
+
+    <button onclick="location.href='dashboard.html'" class="btn-voltar">⬅️ Voltar</button>
+  </div>
+
+  <script src="js/entregues.js"></script>
+</body>
+</html>

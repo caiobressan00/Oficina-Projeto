@@ -1,0 +1,261 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+.dashboard-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 400px;
+}
+
+.dashboard-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dashboard-buttons button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #007BFF;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dashboard-buttons button:hover {
+  background: #0056b3;
+}
+.perfil-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  width: 450px;
+  margin: auto;
+}
+
+.perfil-info, .perfil-horas {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.perfil-horas form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.perfil-horas input, .perfil-horas button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.perfil-horas button {
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.perfil-horas button:hover {
+  background: #1e7e34;
+}
+
+.btn-voltar {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #007BFF;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-voltar:hover {
+  background: #0056b3;
+}
+.mural-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  width: 500px;
+  margin: auto;
+}
+
+#mural form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#mural input, #mural button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#mural button {
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+}
+
+#mural button:hover {
+  background: #1e7e34;
+}
+
+#listaCarros li {
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin: 5px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.cadastro-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  width: 400px;
+  margin: auto;
+  text-align: center;
+}
+
+.cadastro-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cadastro-container input, 
+.cadastro-container select, 
+.cadastro-container button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.cadastro-container button {
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cadastro-container button:hover {
+  background: #1e7e34;
+}
+.estoque-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.estoque-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.estoque-container th, 
+.estoque-container td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.estoque-container th {
+  background: #f4f4f4;
+}
+
+.estoque-container button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.estoque-container .btn-add {
+  background: #28a745;
+  color: #fff;
+}
+
+.estoque-container .btn-remove {
+  background: #dc3545;
+  color: #fff;
+}
+
+.estoque-container .btn-add:hover {
+  background: #1e7e34;
+}
+
+.estoque-container .btn-remove:hover {
+  background: #a71d2a;
+}
+.entregues-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.entregues-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.entregues-container th,
+.entregues-container td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.entregues-container th {
+  background: #f4f4f4;
+}
+
+.entregues-container button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
